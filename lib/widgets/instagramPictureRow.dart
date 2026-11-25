@@ -28,13 +28,14 @@ class InstagramPictureRow extends StatelessWidget {
               color: Colors.white,
               shape: BoxShape.circle,
             ),
-            child: CircleAvatar(
-              radius: 40.0,
-              backgroundColor: Colors.grey,
-              child: Text(
-                "USER",
-                style: TextStyle(
-                  color: Colors.black
+            child: Container(
+              decoration: BoxDecoration(
+                shape: BoxShape.circle,
+              ),
+              child: ClipOval(
+                child: Image.asset(
+                  "assets/images/user.jpg",
+                  width: 50
                 )
               ),
             ),

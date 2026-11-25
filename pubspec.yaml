@@ -72,6 +72,16 @@ flutter:
     - assets/images/perro4.jpg
     - assets/images/perro5.jpg
     - assets/images/paisajeEj7.jpg
+    - assets/images/insta1.jpg
+    - assets/images/insta2.jpg
+    - assets/images/insta3.jpg
+    - assets/images/insta4.jpg
+    - assets/images/insta5.jpg
+    - assets/images/insta6.jpg
+    - assets/images/insta7.jpg
+    - assets/images/insta8.jpg
+    - assets/images/insta9.jpg
+    - assets/images/user.jpg
   # An image asset can refer to one or more resolution-specific "variants", see
   # https://flutter.dev/to/resolution-aware-images
 
