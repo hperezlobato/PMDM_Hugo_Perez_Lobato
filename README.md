@@ -1,6 +1,6 @@
 # Flutter_Hugo_Perez_Lobato
 
-Proyecto de ejemplo creado con Flutter.
+Proyecto para Programación Multimedia y Dispositivos Móviles
 
 ## Primeros pasos
 

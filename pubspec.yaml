@@ -48,9 +48,27 @@ dev_dependencies:
   # package. See that file for information about deactivating specific lint
   # rules and activating additional ones.
   flutter_lints: ^6.0.0
+  flutter_native_splash: ^2.4.8
+  flutter_launcher_icons: ^0.14.4
 
 # For information on the generic Dart part of this file, see the
 # following page: https://dart.dev/tools/pub/pubspec
+flutter_native_splash:
+  color: "#FFFFFF"
+  image: "assets/images/splashLogo.png"
+  # Configuración específica para Android 12+ (obligatorio en versiones modernas):
+  android_12:
+    image: "assets/images/splashLogo.png"
+    color: "#FFFFFF"
+
+flutter_launcher_icons:
+  android: "launcher_icon"
+  ios: true
+  image_path: "assets/images/icon.png"
+  min_sdk_android: 21
+  # Opcional para iconos adaptativos en Android 8+:
+  adaptive_icon_background: "#FFFFFF"
+  adaptive_icon_foreground: "assets/images/icon.png"
 
 # The following section is specific to Flutter packages.
 flutter:
@@ -82,6 +100,8 @@ flutter:
     - assets/images/insta8.jpg
     - assets/images/insta9.jpg
     - assets/images/user.jpg
+    - assets/images/splashLogo.png
+    - assets/images/mano.jpg
   # An image asset can refer to one or more resolution-specific "variants", see
   # https://flutter.dev/to/resolution-aware-images
 

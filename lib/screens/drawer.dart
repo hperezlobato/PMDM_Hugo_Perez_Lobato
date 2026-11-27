@@ -1,15 +1,4 @@
 import 'package:flutter/material.dart';
-import 'package:flutter_hugo_perez_lobato/screens/ejercicio01.dart';
-import 'package:flutter_hugo_perez_lobato/screens/ejercicio02.dart';
-import 'package:flutter_hugo_perez_lobato/screens/ejercicio03.dart';
-import 'package:flutter_hugo_perez_lobato/screens/ejercicio04.dart';
-import 'package:flutter_hugo_perez_lobato/screens/ejercicio05.dart';
-import 'package:flutter_hugo_perez_lobato/screens/ejercicio06.dart';
-import 'package:flutter_hugo_perez_lobato/screens/ejercicio07.dart';
-import 'package:flutter_hugo_perez_lobato/screens/ejercicio08.dart';
-import 'package:flutter_hugo_perez_lobato/screens/ejercicio09.dart';
-import 'package:flutter_hugo_perez_lobato/screens/ejercicio10.dart';
-import 'package:flutter_hugo_perez_lobato/screens/ejercicio11.dart';
 
 
 class AppDrawer extends StatelessWidget {
@@ -67,12 +56,7 @@ class AppDrawer extends StatelessWidget {
             onTap: (){
               Navigator.pop(context);
 
-              Navigator.push(
-                context,
-                MaterialPageRoute(
-                  builder: (context) => const AppEjercicio1(),
-                  )
-              );
+              Navigator.pushNamed(context, '/ejercicio1');
             },
           ),
           ListTile(
@@ -87,12 +71,7 @@ class AppDrawer extends StatelessWidget {
             onTap: (){
               Navigator.pop(context);
 
-              Navigator.push(
-                context,
-                MaterialPageRoute(
-                  builder: (context) => const AppEjercicio2(),
-                  )
-              );
+              Navigator.pushNamed(context, '/ejercicio2');
             },
           ),
           ListTile(
@@ -107,12 +86,7 @@ class AppDrawer extends StatelessWidget {
             onTap: (){
               Navigator.pop(context);
 
-              Navigator.push(
-                context,
-                MaterialPageRoute(
-                  builder: (context) => const AppEjercicio3(),
-                  )
-              );
+              Navigator.pushNamed(context, '/ejercicio3');
             },
           ),
           ListTile(
@@ -127,12 +101,7 @@ class AppDrawer extends StatelessWidget {
             onTap: (){
               Navigator.pop(context);
 
-              Navigator.push(
-                context,
-                MaterialPageRoute(
-                  builder: (context) => const AppEjercicio4(),
-                  )
-              );
+              Navigator.pushNamed(context, '/ejercicio4');
             },
           ),
           ListTile(
@@ -147,12 +116,7 @@ class AppDrawer extends StatelessWidget {
             onTap: (){
               Navigator.pop(context);
 
-              Navigator.push(
-                context,
-                MaterialPageRoute(
-                  builder: (context) => const AppEjercicio5(),
-                  )
-              );
+              Navigator.pushNamed(context, '/ejercicio5');
             },
           ),
           ListTile(
@@ -167,12 +131,7 @@ class AppDrawer extends StatelessWidget {
             onTap: (){
               Navigator.pop(context);
 
-              Navigator.push(
-                context,
-                MaterialPageRoute(
-                  builder: (context) => const AppEjercicio6(),
-                  )
-              );
+              Navigator.pushNamed(context, '/ejercicio6');
             },
           ),
           ListTile(
@@ -187,12 +146,7 @@ class AppDrawer extends StatelessWidget {
             onTap: (){
               Navigator.pop(context);
 
-              Navigator.push(
-                context,
-                MaterialPageRoute(
-                  builder: (context) => const AppEjercicio7(),
-                  )
-              );
+              Navigator.pushNamed(context, '/ejercicio7');
             },
           ),
           ListTile(
@@ -207,12 +161,7 @@ class AppDrawer extends StatelessWidget {
             onTap: (){
               Navigator.pop(context);
 
-              Navigator.push(
-                context,
-                MaterialPageRoute(
-                  builder: (context) => const AppEjercicio8(),
-                  )
-              );
+              Navigator.pushNamed(context, '/ejercicio8');
             },
           ),
           ListTile(
@@ -227,12 +176,7 @@ class AppDrawer extends StatelessWidget {
             onTap: (){
               Navigator.pop(context);
 
-              Navigator.push(
-                context,
-                MaterialPageRoute(
-                  builder: (context) => const AppEjercicio9(),
-                  )
-              );
+              Navigator.pushNamed(context, '/ejercicio9');
             },
           ),
           ListTile(
@@ -247,12 +191,7 @@ class AppDrawer extends StatelessWidget {
             onTap: (){
               Navigator.pop(context);
 
-              Navigator.push(
-                context,
-                MaterialPageRoute(
-                  builder: (context) => const AppEjercicio10(),
-                  )
-              );
+              Navigator.pushNamed(context, '/ejercicio10');
             },
           ),
           ListTile(
@@ -267,12 +206,37 @@ class AppDrawer extends StatelessWidget {
             onTap: (){
               Navigator.pop(context);
 
-              Navigator.push(
-                context,
-                MaterialPageRoute(
-                  builder: (context) => const AppEjercicio11(),
-                  )
-              );
+              Navigator.pushNamed(context, '/ejercicio11');
+            },
+          ),
+          ListTile(
+            title: Center(
+              child: Text(
+                "Ejercicio 12",
+                style: TextStyle(
+                  fontWeight: FontWeight.bold,
+                ),
+              ),
+            ),
+            onTap: (){
+              Navigator.pop(context);
+
+              Navigator.pushNamed(context, '/ejercicio12');
+            },
+          ),
+          ListTile(
+            title: Center(
+              child: Text(
+                "Ejercicio 13",
+                style: TextStyle(
+                  fontWeight: FontWeight.bold,
+                ),
+              ),
+            ),
+            onTap: (){
+              Navigator.pop(context);
+
+              Navigator.pushNamed(context, '/ejercicio13');
             },
           ),
 				],
