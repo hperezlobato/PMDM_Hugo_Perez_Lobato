@@ -32,10 +32,12 @@ class InstagramPictureRow extends StatelessWidget {
               decoration: BoxDecoration(
                 shape: BoxShape.circle,
               ),
-              child: ClipOval(
-                child: Image.asset(
-                  "assets/images/user.jpg",
-                  width: 50
+              child: CircleAvatar(
+                radius: 40,
+                backgroundColor: Colors.black87,
+                child: Icon(
+                  Icons.account_box,
+                  color: Colors.white,
                 )
               ),
             ),
