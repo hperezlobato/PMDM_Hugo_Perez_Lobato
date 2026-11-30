@@ -1,13 +1,11 @@
-import 'package:flutter/material.dart';
 import 'screens/screens.dart';
 
-
-const miColor = Color.fromARGB(255, 63, 79, 255);
 void main(){
 	runApp(
   	MaterialApp(
+      theme: AppTheme.miTema,
       debugShowCheckedModeBanner: false,
-    	title: 'Mi primera aplicación',
+    	title: 'PMDM - HUGO PEREZ LOBATO',
       initialRoute: '/',
       routes: {
         '/':(context) => const HomeScreen(),

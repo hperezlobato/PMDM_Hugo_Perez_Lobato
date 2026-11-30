@@ -1,4 +1,3 @@
-import 'package:flutter/material.dart';
 import 'screens.dart';
 import 'dart:async';
 import 'dart:math';
@@ -59,13 +58,10 @@ class _AppEjercicio13State extends State<AppEjercicio13> {
   Widget build(BuildContext context) {
     return Scaffold(
       appBar: AppBar(
-        backgroundColor: miColor,
-        title: Center(
-          child: Text(
-            "EJERCICIO 13",
-            style: TextStyle(
-              color: Colors.white,
-            ),
+        title: Text(
+          "EJERCICIO 13",
+          style: TextStyle(
+            color: Colors.white,
           ),
         ),
       ),

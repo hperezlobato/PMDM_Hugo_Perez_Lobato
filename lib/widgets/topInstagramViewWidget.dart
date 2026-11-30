@@ -1,4 +1,4 @@
-import 'package:flutter/material.dart';
+import '../screens/screens.dart';
 
 class TopInstagramBarWidget extends StatelessWidget {
   const TopInstagramBarWidget({super.key});

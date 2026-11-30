@@ -1,4 +1,4 @@
-import 'package:flutter/material.dart';
+import '../screens/screens.dart';
 
 class InstagramStoriesSection extends StatelessWidget {
   const InstagramStoriesSection({super.key});

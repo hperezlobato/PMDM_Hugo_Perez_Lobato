@@ -1,4 +1,4 @@
-import 'package:flutter/material.dart';
+import '../screens/screens.dart';
 
 class Instagramprofiledescription extends StatelessWidget {
   const Instagramprofiledescription({super.key});

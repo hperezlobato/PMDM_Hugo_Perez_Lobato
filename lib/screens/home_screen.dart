@@ -1,4 +1,3 @@
-import 'package:flutter/material.dart';
 import 'screens.dart';
 
 class HomeScreen extends StatelessWidget {
@@ -8,13 +7,10 @@ class HomeScreen extends StatelessWidget {
   Widget build(BuildContext context) {
     return Scaffold(
       appBar: AppBar(
-        backgroundColor: miColor,
-        title: Center(
-          child: Text(
-            "PMDM - HUGO PÉREZ LOBATO",
-            style: TextStyle(
-              color: Colors.white,
-            ),
+        title: Text(
+          "PMDM - HUGO PÉREZ LOBATO",
+          style: TextStyle(
+            color: Colors.white,
           ),
         ),
       ),

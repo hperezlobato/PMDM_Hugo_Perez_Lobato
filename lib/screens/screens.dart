@@ -1,3 +1,5 @@
+export 'package:flutter/material.dart';
+export '../theme/app_theme.dart';
 export 'drawer.dart';
 export '../main.dart';
 export 'home_screen.dart';
@@ -14,3 +16,8 @@ export 'ejercicio10.dart';
 export 'ejercicio11.dart';
 export 'ejercicio12.dart';
 export 'ejercicio13.dart';
+export '../widgets/instagramPictureRow.dart';
+export '../widgets/instagramPostsSection.dart';
+export '../widgets/instagramProfileDescription.dart';
+export '../widgets/instagramStoriesSection.dart';
+export '../widgets/topInstagramViewWidget.dart';

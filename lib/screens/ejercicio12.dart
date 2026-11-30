@@ -1,5 +1,4 @@
-import 'package:flutter/material.dart';
-import 'package:flutter_hugo_perez_lobato/main.dart';
+import 'screens.dart';
 import 'dart:math';
 import 'dart:async';
 
@@ -52,13 +51,10 @@ class _RandomColors extends State<RandomColors> {
       home: Scaffold(
         backgroundColor: Colors.white,
         appBar: AppBar(
-          backgroundColor: miColor,
-          title: Center(
-            child: Text(
-              "EJERCICIO 12",
-              style: TextStyle(
-                color: Colors.white
-              ),
+          title: Text(
+            "EJERCICIO 12",
+            style: TextStyle(
+              color: Colors.white
             ),
           ),
         ),

@@ -1,4 +1,4 @@
-import 'package:flutter/material.dart';
+import '../screens/screens.dart';
 
 class InstagramPictureRow extends StatelessWidget {
   const InstagramPictureRow({super.key});

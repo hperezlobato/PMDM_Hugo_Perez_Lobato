@@ -1,6 +1,4 @@
-import 'package:flutter/material.dart';
-import 'package:flutter_hugo_perez_lobato/main.dart';
-import 'package:flutter_hugo_perez_lobato/screens/drawer.dart';
+import 'screens.dart';
 
 class AppEjercicio10 extends StatefulWidget {
   const AppEjercicio10({super.key});
@@ -35,13 +33,10 @@ class _AppEjercicio10State extends State<AppEjercicio10> {
   Widget build(BuildContext context) {
     return Scaffold(
       appBar: AppBar(
-        backgroundColor: miColor,
-        title: Center(
-          child: Text(
-            "EJERCICIO 10",
-            style: TextStyle(
-              color: Colors.white,
-            ),
+        title: Text(
+          "EJERCICIO 10",
+          style: TextStyle(
+            color: Colors.white,
           ),
         ),
       ),
